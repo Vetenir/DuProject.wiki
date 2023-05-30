@@ -1,5 +1,4 @@
 # FlapPyUfo 시작하기 위한 설치 및 설정방법
------------
 
 1. 먼저 [파이썬](https://www.python.org/) 설치 
 
@@ -13,11 +12,9 @@
    ```
    $ git clone https://github.com/Vetenir/DuProject.git
    ```
-
 5. 복사한 repository를 파이참으로 게임을 실행하면 게임이 시작됩니다.
 
 # 게임설명
------------- 
  
 * space키를 사용하여 장애물을 피하는 게임입니다.
 
