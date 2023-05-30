@@ -1,6 +1,6 @@
 # FlapPyUfo 시작하기 위한 설치 및 설정방법
 
-1. 먼저 [파이썬](https://www.python.org/) 설치 
+1. 먼저 [파이썬](https://www.python.org/) 설치
 
 2. [pipenv](https://pipenv.readthedocs.io/en/latest/) 설치
 
